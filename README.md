@@ -1,16 +1,35 @@
-## Hi there 👋
+💻 *making cool stuff, breaking it, then calling it a feature.*  
+☕ fueled by caffeine, chaos, and the occasional miracle.  
 
-<!--
-**WithRae/WithRae** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🌸 about me  
+- 💬 ask me about: how I broke something and somehow made it work better  
+- 🌈 fun fact: my code works perfectly... until someone’s watching
+ ---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 **Currently Learning**
+> - Git & GitHub — figuring out version control (and occasionally losing control).  
+> - JavaScript — making the web dance, one console error at a time.  
+> - React — because components make commitment easier.  
+> - Python — my comfort language, even when it doesn’t comfort me back.
+> - AI & Machine Learning — teaching machines to think (and hoping they don’t judge my code). 
+  
+
+---
+
+### ⚡ current goals  
+- get comfy with Git & GitHub (hi 👋)  
+- build small web projects  
+
+---
+
+### 🪶 quote I live by  
+> “If it compiles, it ships.” – probably me
+
+---
+
+### 📊 my stats  
+![Rae's GitHub stats](https://github-readme-stats.vercel.app/api?username=withrae&show_icons=true&theme=calm)
+
+
