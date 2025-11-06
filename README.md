@@ -13,7 +13,17 @@
 > - JavaScript — making the web dance, one console error at a time.  
 > - React — because components make commitment easier.  
 > - Python — my comfort language, even when it doesn’t comfort me back.
-> - AI & Machine Learning — teaching machines to think (and hoping they don’t judge my code). 
+> - AI & Machine Learning — teaching machines to think (and hoping they don’t judge my code).
+---
+
+### 🧩 **Tech Stack & Tools**
+> 🖥️ **Languages:** Python • JavaScript • HTML • CSS  
+> ⚙️ **Frameworks & Libraries:** React • Node.js (learning phase)  
+> 🧠 **AI / ML Tools:** TensorFlow • scikit-learn (exploring)  
+> 🪄 **Other Tools:** Git • GitHub • VS Code • Figma  
+
+---
+
   
 
 ---
