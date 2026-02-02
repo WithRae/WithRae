@@ -1,11 +1,11 @@
-💻 *making cool stuff, breaking it, then calling it a feature.*  
-☕ fueled by caffeine, chaos, and the occasional miracle.  
+ *making cool stuff, breaking it, then calling it a feature.*  
+ fueled by caffeine, chaos, and the occasional miracle.  
 
 ---
 
 ### 🌸 about me  
-- 💬 ask me about: how I broke something and somehow made it work better  
-- 🌈 fun fact: my code works perfectly... until someone’s watching
+-  ask me about: how I broke something and somehow made it work better  
+-  fun fact: my code works perfectly... until someone’s watching
  ---
 
 ### 🧠 **Currently Learning**
@@ -17,10 +17,10 @@
 ---
 
 ### 🧩 **Tech Stack & Tools**
-> 🖥️ **Languages:** Python • JavaScript • HTML • CSS  
-> ⚙️ **Frameworks & Libraries:** React • Node.js (learning phase)  
-> 🧠 **AI / ML Tools:** TensorFlow • scikit-learn (exploring)  
-> 🪄 **Other Tools:** Git • GitHub • VS Code • Figma  
+>  **Languages:** Python • JavaScript • HTML • CSS  
+>  **Frameworks & Libraries:** React • Node.js (learning phase)  
+>  **AI / ML Tools:** TensorFlow • scikit-learn (exploring)  
+>  **Other Tools:** Git • GitHub • VS Code • Figma  
 
 ---
 
@@ -38,8 +38,5 @@
 > “If it compiles, it ships.” – probably me
 
 ---
-
-### 📊 my stats  
-![Rae's GitHub stats](https://github-readme-stats.vercel.app/api?username=withrae&show_icons=true&theme=calm)
 
 
